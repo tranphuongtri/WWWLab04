@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/14afb019-322e-41a9-b87d-773cb2aec37f/console.sql" value="14afb019-322e-41a9-b87d-773cb2aec37f" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/14afb019-322e-41a9-b87d-773cb2aec37f/console_1.sql" value="14afb019-322e-41a9-b87d-773cb2aec37f" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/14afb019-322e-41a9-b87d-773cb2aec37f/console_2.sql" value="14afb019-322e-41a9-b87d-773cb2aec37f" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/14afb019-322e-41a9-b87d-773cb2aec37f/console_3.sql" value="14afb019-322e-41a9-b87d-773cb2aec37f" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/14afb019-322e-41a9-b87d-773cb2aec37f/console_4.sql" value="14afb019-322e-41a9-b87d-773cb2aec37f" />
+    <file url="file://$PROJECT_DIR$/Lab04-main/student-crud/ddl_Student.sql" value="14afb019-322e-41a9-b87d-773cb2aec37f" />
+  </component>
+</project>
